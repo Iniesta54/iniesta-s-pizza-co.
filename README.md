@@ -4,7 +4,7 @@ A React-based pizza menu application built to practise modern front-end developm
 
 ## 🌐 Live Demo
 
-[View Live Application](YOUR_NETLIFY_LINK_HERE)
+[View Live Application](https://iniestas-pizza-menu.netlify.app/)
 
 ## 📌 About the Project
 
