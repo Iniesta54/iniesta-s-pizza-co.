@@ -1,70 +1,108 @@
-# Getting Started with Create React App
+# 🏦 Iniesta Banking Solutions
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A browser-based banking application built with HTML, CSS and Vanilla JavaScript. Inspired by the Bankist project, this application demonstrates interactive banking operations and modern JavaScript functionality.
 
-## Available Scripts
+## 🌐 Live Demo
 
-In the project directory, you can run:
+[View Live Application](YOUR_NETLIFY_LINK_HERE)
 
-### `npm start`
+## 📌 About the Project
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Iniesta Banking Solutions is a front-end banking application that simulates basic banking activities through an interactive user interface.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Users can log in using demo account credentials, view account movements, check balances, and interact with banking operations such as money transfers, loan requests and account closure.
 
-### `npm test`
+The project focuses on strengthening JavaScript fundamentals through practical application development.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Features
 
-### `npm run build`
+- Demo account login system.
+- Account balance display.
+- Deposit and withdrawal transaction history.
+- Money transfer interface.
+- Loan request interface.
+- Account closure interface.
+- Account movement sorting interface.
+- Automatic username generation from account holder names.
+- Banking dashboard with a clean, responsive-style layout.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+*Note: This is a front-end demonstration project. It does not connect to real banking infrastructure or process actual financial transactions.*
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **HTML5** – Application structure and content.
+- **CSS3** – Styling, CSS Grid and Flexbox layouts.
+- **JavaScript (ES6+)** – Application logic and interactivity.
+- **Google Fonts (Poppins)** – Typography.
 
-### `npm run eject`
+## 🧠 JavaScript Concepts Practised
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+This project provided practical experience with:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- DOM selection and manipulation.
+- JavaScript objects and arrays.
+- Array methods: `map()`, `filter()`, `reduce()` and `forEach()`.
+- Template literals.
+- Arrow functions and callback functions.
+- Event handling.
+- Destructuring and data manipulation.
+- JavaScript Maps.
+- Dynamic HTML rendering.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🔐 Demo Login Credentials
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The application includes demonstration accounts:
 
-## Learn More
+| Username | PIN |
+|---|---|
+| jd | 1111 |
+| jd | 2222 |
+| stw | 3333 |
+| ss | 4444 |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+These are sample credentials included in the JavaScript source code. They are not secure authentication credentials.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🚀 Getting Started
 
-### Code Splitting
+No package installation is required.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Clone the repository:
 
-### Analyzing the Bundle Size
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+2. Navigate into the project directory:
 
-### Making a Progressive Web App
+   ```bash
+   cd Iniesta-Banking-Solutions
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+3. Open `index.html` in your browser, or use the VS Code Live Server extension.
 
-### Advanced Configuration
+## 📁 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```text
+Iniesta-Banking-Solutions/
+│
+├── index.html
+├── style.css
+├── script.js
+├── logo.png
+├── icon.png
+└── Bankist-flowchart.png
+```
 
-### Deployment
+## 👨‍💻 Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Iniesta**
 
-### `npm run build` fails to minify
+Front-End Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+HTML | CSS | JavaScript
+
+Built as part of my continued journey in front-end development and JavaScript application building.
+
+## 📄 Disclaimer
+
+This application is intended for educational and portfolio demonstration purposes only. It is not a real banking service and should not be used for actual financial transactions.
