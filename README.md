@@ -1,6 +1,6 @@
-# 🏦 Iniesta Banking Solutions
+# 🍕 Pizza Menu
 
-A browser-based banking application built with HTML, CSS and Vanilla JavaScript. Inspired by the Bankist project, this application demonstrates interactive banking operations and modern JavaScript functionality.
+A React-based pizza menu application built to practise modern front-end development and component-based architecture.
 
 ## 🌐 Live Demo
 
@@ -8,63 +8,29 @@ A browser-based banking application built with HTML, CSS and Vanilla JavaScript.
 
 ## 📌 About the Project
 
-Iniesta Banking Solutions is a front-end banking application that simulates basic banking activities through an interactive user interface.
+Pizza Menu is a front-end web application developed using React. The project focuses on presenting a pizza menu through a structured and user-friendly interface.
 
-Users can log in using demo account credentials, view account movements, check balances, and interact with banking operations such as money transfers, loan requests and account closure.
-
-The project focuses on strengthening JavaScript fundamentals through practical application development.
-
-## ✨ Features
-
-- Demo account login system.
-- Account balance display.
-- Deposit and withdrawal transaction history.
-- Money transfer interface.
-- Loan request interface.
-- Account closure interface.
-- Account movement sorting interface.
-- Automatic username generation from account holder names.
-- Banking dashboard with a clean, responsive-style layout.
-
-*Note: This is a front-end demonstration project. It does not connect to real banking infrastructure or process actual financial transactions.*
+It was built as part of my journey towards improving my React.js skills and understanding how reusable components work together to create interactive web applications.
 
 ## 🛠️ Technologies Used
 
-- **HTML5** – Application structure and content.
-- **CSS3** – Styling, CSS Grid and Flexbox layouts.
-- **JavaScript (ES6+)** – Application logic and interactivity.
-- **Google Fonts (Poppins)** – Typography.
+- **React.js** – Building the user interface.
+- **JavaScript (ES6+)** – Application logic.
+- **HTML5** – Page structure.
+- **CSS3** – Styling and layout.
+- **npm** – Dependency management and development scripts.
 
-## 🧠 JavaScript Concepts Practised
+## ✨ Project Highlights
 
-This project provided practical experience with:
-
-- DOM selection and manipulation.
-- JavaScript objects and arrays.
-- Array methods: `map()`, `filter()`, `reduce()` and `forEach()`.
-- Template literals.
-- Arrow functions and callback functions.
-- Event handling.
-- Destructuring and data manipulation.
-- JavaScript Maps.
-- Dynamic HTML rendering.
-
-## 🔐 Demo Login Credentials
-
-The application includes demonstration accounts:
-
-| Username | PIN |
-|---|---|
-| jd | 1111 |
-| jd | 2222 |
-| stw | 3333 |
-| ss | 4444 |
-
-These are sample credentials included in the JavaScript source code. They are not secure authentication credentials.
+- React component-based architecture.
+- Reusable UI components.
+- Structured application development.
+- Separation of application logic and presentation.
+- Front-end development using modern JavaScript.
 
 ## 🚀 Getting Started
 
-No package installation is required.
+To run the project locally:
 
 1. Clone the repository:
 
@@ -75,34 +41,42 @@ No package installation is required.
 2. Navigate into the project directory:
 
    ```bash
-   cd Iniesta-Banking-Solutions
+   cd pizza-menu
    ```
 
-3. Open `index.html` in your browser, or use the VS Code Live Server extension.
+3. Install dependencies:
 
-## 📁 Project Structure
+   ```bash
+   npm install
+   ```
 
-```text
-Iniesta-Banking-Solutions/
-│
-├── index.html
-├── style.css
-├── script.js
-├── logo.png
-├── icon.png
-└── Bankist-flowchart.png
-```
+4. Start the development server:
+
+   ```bash
+   npm start
+   ```
+
+*Note: The start command depends on the scripts configured in `package.json`.*
+
+## 🎯 Learning Objectives
+
+This project helped me practise:
+
+- React fundamentals.
+- Component-based development.
+- JSX syntax.
+- JavaScript integration with React.
+- Organising a front-end project.
+- Managing project dependencies with npm.
 
 ## 👨‍💻 Developer
 
 **Iniesta**
 
-Front-End Developer
+Front-End Developer | React.js | JavaScript | HTML | CSS
 
-HTML | CSS | JavaScript
+Developed as part of my continued front-end development journey.
 
-Built as part of my continued journey in front-end development and JavaScript application building.
+## 📄 License
 
-## 📄 Disclaimer
-
-This application is intended for educational and portfolio demonstration purposes only. It is not a real banking service and should not be used for actual financial transactions.
+Created for educational and portfolio demonstration purposes.
